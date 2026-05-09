@@ -7,6 +7,7 @@ import Button from "./Button";
 
 function App() {
   return <Button />;
-}
+  return <Button />;
+  }
 
 export default App;
