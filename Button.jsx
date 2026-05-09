@@ -12,6 +12,7 @@ function Button() {
     <>
       <input value={name} onChange={(e) => handleonchange(e)}></input>
       <p>name:{name}</p>
+      <br/>
       <select value={res} onChange={handleit}>
         <option value="react">react</option>
         <option value="angular">angular</option>
